@@ -1,0 +1,21 @@
+body {
+    background-color: beige;
+    text-align: center;
+    
+}
+
+h1 {
+    color: black;
+}
+
+h3 {
+    color: blue;
+}
+
+p {
+    color: cadetblue;
+}
+
+#footer {
+    color: crimson;
+}

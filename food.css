@@ -1,0 +1,33 @@
+
+<!-- body {
+    background-color: aquamarine; 
+} -->
+
+.pimg3{
+    position: relative;
+    opacity: 0.7;
+    height: 500px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.pimg3{
+    background-image: url("cuisine.png");
+    min-height: 500px;
+}
+
+.section{
+    text-align: center;
+    padding: 50px 80px;
+}
+
+.ptext{
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    font-size: 25px;
+    color: white;
+    text-transform: lowercase;
+}

@@ -1,0 +1,27 @@
+#left{
+    height: 400px;
+    width: 400px;
+    margin: 0;
+    float: left;
+}
+
+body{
+    text-align: center;
+    background-image: linear-gradient(blue,white);
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h1 {
+    color: aquamarine;
+}
+
+h3 {
+    color: aqua;
+}
+
+#right{
+    height: 285px;
+    width: 285px;
+    margin: 0;
+    float: right;
+}
